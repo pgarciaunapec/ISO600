@@ -1,7 +1,6 @@
 const messages = [
   'Hello World',
   'Hola Mundo',
-  'Bonjour le Monde',
   'Hallo Welt',
   'こんにちは世界'
 ];
